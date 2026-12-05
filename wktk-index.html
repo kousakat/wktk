@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
+<title>wktk.net</title>
+<meta name="description" content="wktk.net — テンコの部屋への入口">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --text: #111214;
+    --muted: #6b7078;
+    --border: #e3e5e8;
+    --accent: #2e7d4f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e0f11;
+      --text: #f2f3f5;
+      --muted: #9aa0a8;
+      --border: #26292e;
+      --accent: #7fd6a4;
+    }
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html {
+    background: var(--bg);
+    color-scheme: light dark;
+  }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 48px 24px;
+    gap: 40px;
+  }
+  .wordmark {
+    font-size: clamp(56px, 14vw, 128px);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1;
+  }
+  .wordmark .dot { color: var(--accent); }
+  .tagline {
+    color: var(--muted);
+    font-size: clamp(14px, 3.5vw, 17px);
+    letter-spacing: 0.08em;
+    margin-top: -24px;
+  }
+  .enter {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 14px 36px;
+    border: 1px solid var(--text);
+    border-radius: 999px;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    transition: background-color .2s ease, color .2s ease;
+  }
+  .enter:hover, .enter:focus-visible {
+    background: var(--text);
+    color: var(--bg);
+  }
+  .enter .arrow { color: var(--accent); margin-left: 8px; }
+  .enter:hover .arrow, .enter:focus-visible .arrow { color: inherit; }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 20px 24px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    letter-spacing: 0.04em;
+  }
+</style>
+</head>
+<body>
+  <main>
+    <div>
+      <h1 class="wordmark">wktk<span class="dot">.</span>net</h1>
+      <p class="tagline">わくわく てかてか ネットワーク</p>
+    </div>
+    <a class="enter" href="https://tenko.wktk.net/">テンコの部屋<span class="arrow">&rarr;</span></a>
+  </main>
+  <footer>&copy; 2026 高坂</footer>
+</body>
+</html>
